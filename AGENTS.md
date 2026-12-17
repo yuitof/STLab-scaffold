@@ -64,7 +64,7 @@
 │   └── tex
 │       ├── paper.tex
 │       └── sections
-│           ├── 01.tex … 07.tex
+│           ├── <number>.tex
 │           └── cover.tex
 ├── scripts
 │   ├── markdown_state.py
