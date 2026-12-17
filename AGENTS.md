@@ -57,7 +57,7 @@
 │       └── template.tex
 ├── paper
 │   ├── markdown
-│   │   ├── 01.md … 07.md
+│   │   ├── <number>.md
 │   │   ├── cover.md
 │   │   └── preview.md
 │   ├── submission
@@ -146,6 +146,8 @@ Build outputs, watcher runtime files, `.preview-state.json`, Python caches, oper
 - After changing bibliography entries, update the corresponding citations in the active source format: Markdown during drafting, or LaTeX after conversion. Update only the sources and outputs authorized for the current task, regenerating the submission PDF when the task requires it. Leave preserved Markdown drafts unchanged when editing LaTeX.
 
 ## Equations, Figures, and Tables
+
+Use Excel or a tool designated by the assignment instructions to create graphs for drafts and final reports. Obtain my approval before using any other graphing tool.
 
 These typesetting requirements apply to LaTeX and the compiled report. Markdown drafts may remain incomplete while writing.
 
